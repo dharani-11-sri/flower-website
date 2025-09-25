@@ -1,0 +1,22 @@
+.cc2 img{
+
+
+
+padding: 40px;
+border-radius : 65px;
+
+
+
+}
+
+
+.secondimgcontasiner img {
+padding: 30PX;
+border-radius:185PX;
+width: 30%;
+margin: 1%;
+height: 450px;
+}
+.second{
+    overflow: hidden;
+}
